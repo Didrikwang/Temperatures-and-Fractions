@@ -8,7 +8,8 @@ deliverable_4/
 ├── pyproject.toml                # pytest settings (tests/ and src/)
 ├── requirements.txt
 ├── notebooks/
-│   ├── deliverable_4.ipynb       # design choices, demos and test output
+│   ├── deliverable_4.ipynb       # design choices, demos, tests, GenAI
+│   └── deliverable_4.pdf
 ├── src/
 │   ├── fraction.py               # Fraction class (Task 2)
 │   └── temperature.py            # Temperature class (Task 1)
